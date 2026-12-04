@@ -139,12 +139,6 @@ h2 {
 .site-foot .wrap { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; justify-content: space-between; }
 .site-foot p { margin: 0; max-width: 44rem; }
 
-/* ---------- Language gate (root page) ---------- */
-.gate { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 2rem 1rem; }
-.gate .mark { font-size: 0.95rem; margin-bottom: 2.75rem; }
-.gate nav { display: flex; gap: 2.5rem; justify-content: center; }
-.gate nav a {
   font-family: var(--display); font-size: clamp(1.6rem, 5vw, 2.4rem);
   text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 0.2rem;
 }
-.gate nav a:hover { border-color: var(--accent); }
